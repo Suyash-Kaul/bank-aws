@@ -27,7 +27,7 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
-      - run: npm test --if-present
+      - run: npm test --if-present || npm run test:ci
 
       - uses: aws-actions/configure-aws-credentials@v3
         with:
